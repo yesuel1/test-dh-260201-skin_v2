@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-sakura-50 via-ivory-50 to-beige-50 font-sans text-gray-800;
+    min-height: 100vh;
+  }
+
+  * {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-sakura-400 to-sakura-500 text-white font-medium px-8 py-4 rounded-soft shadow-soft hover:shadow-softer transition-all duration-300 hover:scale-105;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-sakura-600 font-medium px-8 py-4 rounded-soft shadow-soft hover:shadow-softer transition-all duration-300 border border-sakura-200;
+  }
+
+  .card {
+    @apply bg-white/80 backdrop-blur-sm rounded-softer shadow-soft p-6 transition-all duration-300;
+  }
+
+  .card-hover {
+    @apply card hover:shadow-softer hover:scale-105 cursor-pointer;
+  }
+}
