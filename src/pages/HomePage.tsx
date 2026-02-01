@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Sparkles, ArrowRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 
 interface HomePageProps {
   onStart: () => void;
@@ -20,8 +20,12 @@ export default function HomePage({ onStart }: HomePageProps) {
           transition={{ delay: 0.2 }}
           className="mb-8"
         >
-          <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-sakura-300 to-sakura-400 rounded-full mb-6">
-            <Sparkles className="w-10 h-10 text-white" />
+          <div className="inline-flex items-center justify-center w-20 h-20 bg-gradient-to-br from-sakura-300 to-sakura-400 rounded-full mb-6 overflow-hidden">
+            <img
+              src="/picture/다나쌤숙제4937a30db4774a25a3489621a6cbdb9b_PicCopilot_656ba.png"
+              alt="Logo"
+              className="w-full h-full object-cover"
+            />
           </div>
           <h1 className="text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-sakura-600 to-sakura-400 bg-clip-text text-transparent">
             あなたの肌タイプを診断
